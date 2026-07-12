@@ -1,0 +1,11 @@
+{
+  "classes": [
+    "barred_spiral",
+    "edge_on_spiral",
+    "irregular",
+    "spiral"
+  ],
+  "temperature": 7.550000000000006,
+  "threshold": 0.3,
+  "irregular_class": "irregular"
+}
